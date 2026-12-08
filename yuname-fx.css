@@ -1,0 +1,8 @@
+#ymlp.ym-js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease-out,transform .7s ease-out}
+#ymlp.ym-js .rv.ym-in{opacity:1;transform:none}
+@keyframes ymFlk{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}93.5%{opacity:.55}95%{opacity:1}}
+@keyframes ymBob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+#ymlp .ym-flk{animation:ymFlk 7s linear infinite}
+#ymlp .ym-flk2{animation:ymFlk 11s linear infinite 3s}
+#ymlp .ym-bob{animation:ymBob 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){#ymlp .ym-flk,#ymlp .ym-flk2,#ymlp .ym-bob{animation:none}#ymlp.ym-js .rv{opacity:1;transform:none;transition:none}}

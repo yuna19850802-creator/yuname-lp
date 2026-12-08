@@ -1,0 +1,14 @@
+document.addEventListener('DOMContentLoaded',function(){
+(function(){var v=document.getElementById('ymhero');if(!v)return;
+function on(){v.muted=false;v.volume=1;off();}
+function off(){['pointerdown','touchstart','keydown'].forEach(function(t){document.removeEventListener(t,on,true);});}
+v.muted=false;var p=v.play();
+if(p&&p.catch){p.catch(function(){v.muted=true;v.play();['pointerdown','touchstart','keydown'].forEach(function(t){document.addEventListener(t,on,true);});});}
+v.addEventListener('volumechange',function(){if(!v.muted)off();});})();
+(function(){var w=document.getElementById('ymlp');if(!w||!('IntersectionObserver' in window))return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+w.className+=' ym-js';
+var io=new IntersectionObserver(function(es){var g=[];es.forEach(function(e){if(e.isIntersecting){g.push(e.target);io.unobserve(e.target);}});
+var n={};g.forEach(function(el){var k=el.parentNode;var i=(n.k===k)?n.i+1:0;n={k:k,i:i};el.style.transitionDelay=(i*0.15)+'s';el.className+=' ym-in';});},{threshold:0.15});
+var els=w.querySelectorAll('.rv');for(var j=0;j<els.length;j++)io.observe(els[j]);})();
+});
