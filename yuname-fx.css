@@ -5,4 +5,5 @@
 #ymlp .ym-flk{animation:ymFlk 7s linear infinite}
 #ymlp .ym-flk2{animation:ymFlk 11s linear infinite 3s}
 #ymlp .ym-bob{animation:ymBob 2.2s ease-in-out infinite}
+@media (max-width:640px){#ymlp .ym-c2{max-width:100%!important;flex-basis:100%!important}#ymlp .ym-c4{max-width:calc(50% - 7px)!important;flex-basis:calc(50% - 7px)!important}}
 @media (prefers-reduced-motion:reduce){#ymlp .ym-flk,#ymlp .ym-flk2,#ymlp .ym-bob{animation:none}#ymlp.ym-js .rv{opacity:1;transform:none;transition:none}}
