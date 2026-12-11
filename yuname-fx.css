@@ -7,3 +7,38 @@
 #ymlp .ym-bob{animation:ymBob 2.2s ease-in-out infinite}
 @media (max-width:640px){#ymlp .ym-c2,#ymlp .ym-c3{max-width:100%!important;flex-basis:100%!important}#ymlp .ym-c4{max-width:calc(50% - 7px)!important;flex-basis:calc(50% - 7px)!important}}
 @media (prefers-reduced-motion:reduce){#ymlp .ym-flk,#ymlp .ym-flk2,#ymlp .ym-bob{animation:none}#ymlp.ym-js .rv{opacity:1;transform:none;transition:none}}
+#ymlp .ymbg-ch1-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ch1.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ch2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ch2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ch3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ch3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-class1-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/class1.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-class2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/class2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-class3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/class3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-class4-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/class4.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ending-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ending.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep1-1-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep1-1.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep1-2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep1-2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep1-3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep1-3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep1-4-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep1-4.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-1-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-1.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-4-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-4.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-5-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-5.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-6-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-6.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-ep2-7-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/ep2-7.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st1-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st1.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st4-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st4.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st5-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st5.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st6v2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st6v2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st7v2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st7v2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-st8v2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/st8v2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-sw2-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/sw2.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-sw3-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/sw3.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-sw4-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/sw4.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-sw5-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/sw5.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-teacher-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/teacher.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-work5-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/work5.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-work6-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/work6.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
+#ymlp .ymbg-work7-jpg{background-image:url(https://cdn.jsdelivr.net/gh/yuna19850802-creator/yuname-lp@main/work7.jpg)!important;background-size:cover;background-position:center;background-repeat:no-repeat}
