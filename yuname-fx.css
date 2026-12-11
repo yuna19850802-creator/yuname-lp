@@ -1,8 +1,8 @@
 #ymlp .ym-card{display:flex!important;align-items:center;justify-content:center;width:100%!important;aspect-ratio:9/16!important;background-color:#000;border-radius:10px}
-#ymlp .ym-g2-14{max-width:calc(50% - 7px)!important}
-#ymlp .ym-g2-20{max-width:calc(50% - 10px)!important}
-#ymlp .ym-g3-14{max-width:calc(33.333% - 9.333px)!important}
-#ymlp .ym-g4-14{max-width:calc(25% - 10.5px)!important}
+#ymlp .ym-g2-14{max-width:calc(50% - 7px)!important;flex-basis:calc(50% - 7px)!important}
+#ymlp .ym-g2-20{max-width:calc(50% - 10px)!important;flex-basis:calc(50% - 10px)!important}
+#ymlp .ym-g3-14{max-width:calc(33.333% - 9.333px)!important;flex-basis:calc(33.333% - 9.333px)!important}
+#ymlp .ym-g4-14{max-width:calc(25% - 10.5px)!important;flex-basis:calc(25% - 10.5px)!important}
 #ymlp.ym-js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease-out,transform .7s ease-out}
 #ymlp.ym-js .rv.ym-in{opacity:1;transform:none}
 @keyframes ymFlk{0%,90%,100%{opacity:1}91%{opacity:.35}92%{opacity:1}93.5%{opacity:.55}95%{opacity:1}}
